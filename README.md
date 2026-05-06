@@ -1,16 +1,50 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm CYUSA REMY ISHIMWE </h1>
+<h3 align="center">Frontend Developer | Building Clean & Functional Web Apps</h3>
+<hr>
 
-<!--
-**Remy1010/Remy1010** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀<h3> About Me<h3>
+- Frontend Developer
+- Game Developer
+- Cybersecurity Enthusiast
+- IoT Engineer
+- Web Developer
 
-Here are some ideas to get you started:
+<hr>
+## 🛠️ Tech Stack
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+
+
+## 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Remy1010&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Remy1010&theme=tokyonight" />
+</p>
+
+---
+
+ 🌱 Currently Improving
+- Writing cleaner code
+- Building real-world projects
+- Learning backend basics
+
+---
+
+ 🤝 Let's Connect
+<p>
+  <a href="https://github.com/Remy1010">GitHub</a> |
+  <a href="#">LinkedIn</a> |
+  <a href="#">Portfolio</a>
+</p>
+
+---
+
+ ⚡ Fun Fact
+> I turn ideas into real working websites 💻🔥
